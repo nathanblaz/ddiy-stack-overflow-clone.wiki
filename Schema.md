@@ -11,6 +11,8 @@ Users
 | createdAt | timestamp | notNull |
 | updatedAt | timestamp | notNull |
 
+* index on `email, unique: true`
+
 Questions
 
 | ColumnName | DataType | Details | 
