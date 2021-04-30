@@ -2,11 +2,11 @@ Users
 
 | ColumnName | DataType | Details | 
 |------------|----------|---------| 
-| id | integer | PK, auto-incr|
+| id | integer | not null, primary key |
 | Name | string | notNull |
 | Email | string | unique, notNull, indexed |
 | Bio | text | |
-|HashedPassword | string.binary | notNull |
+| HashedPassword | string.binary | notNull |
 | Avatar | string | |
 | createdAt | timestamp | notNull |
 | updatedAt | timestamp | notNull |
@@ -15,10 +15,10 @@ Questions
 
 | ColumnName | DataType | Details | 
 |------------|----------|---------| 
-| id | integer | pk, auto-incr |
+| id | integer | not null, primary key |
 | Title | string | notNull | 
 | Query | text | notNull | 
-| ownerId | integer | unique, notNull | 
+| ownerId | integer | notNull, foreign key | 
 | createdAt | timestamp | notNull |
 | updatedAt | timestamp | notNull |
 
@@ -28,30 +28,30 @@ Answers
 
 | ColumnName | DataType | Details | 
 |------------|----------|---------| 
-| id | integer | pk, auto-incr | 
+| id | integer | not null, primary key | 
 | answer | text | notNull | 
-| ownerId | integer | unique, notNull | 
-| questionId | integer | unique, notNull | 
+| ownerId | integer | notNull, foreign key | 
+| questionId | integer | notNull, foreign key | 
 | content | text | |
 | createdAt | timestamp | notNull |
 | updatedAt | timestamp | notNull |
 
-* ownerId references Users table
-* questionId references Questions table
+* `ownerId` references `Users` table
+* `questionId` references `Questions` table
 
 Votes
 
 | ColumnName | DataType | Details | 
 |------------|----------|---------| 
-| id | integer | pk, auto-incr | 
-| ownerId | integer | unique, notNull | 
-| questionId | integer | unique, notNull  | 
+| id | integer | not null, primary key | 
+| ownerId | integer | notNull, foreign key | 
+| questionId | integer | notNull, foreign key | 
 | value | boolean | notNull|
 | createdAt | timestamp | notNull |
 | updatedAt | timestamp | notNull |
 
-* ownerId references Users table
-* questionId references Questions table 
+* `ownerId` references `Users` table
+* `questionId` references `Questions` table 
 
 Visual Associations 
 
