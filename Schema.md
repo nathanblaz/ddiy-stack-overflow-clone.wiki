@@ -3,13 +3,13 @@ Users
 | ColumnName | DataType | Details | 
 |------------|----------|---------| 
 | id | integer | not null, primary key |
-| Name | string | notNull |
-| Email | string | unique, notNull, indexed |
+| Name | string | not null |
+| Email | string | unique, not null, indexed |
 | Bio | text | |
-| HashedPassword | string.binary | notNull |
+| HashedPassword | string.binary | not null |
 | Avatar | string | |
-| createdAt | timestamp | notNull |
-| updatedAt | timestamp | notNull |
+| createdAt | timestamp | not null |
+| updatedAt | timestamp | not null |
 
 * index on `email, unique: true`
 
@@ -18,11 +18,11 @@ Questions
 | ColumnName | DataType | Details | 
 |------------|----------|---------| 
 | id | integer | not null, primary key |
-| Title | string | notNull | 
+| Title | string | not null | 
 | Query | text | notNull | 
-| ownerId | integer | notNull, foreign key | 
-| createdAt | timestamp | notNull |
-| updatedAt | timestamp | notNull |
+| ownerId | integer | not null, foreign key | 
+| createdAt | timestamp | not null |
+| updatedAt | timestamp | not null |
 
 * `ownerId` references `Users` table
 
@@ -31,12 +31,12 @@ Answers
 | ColumnName | DataType | Details | 
 |------------|----------|---------| 
 | id | integer | not null, primary key | 
-| answer | text | notNull | 
-| ownerId | integer | notNull, foreign key | 
-| questionId | integer | notNull, foreign key | 
+| answer | text | not null | 
+| ownerId | integer | not null, foreign key | 
+| questionId | integer | not null, foreign key | 
 | content | text | |
-| createdAt | timestamp | notNull |
-| updatedAt | timestamp | notNull |
+| createdAt | timestamp | not null |
+| updatedAt | timestamp | not null |
 
 * `ownerId` references `Users` table
 * `questionId` references `Questions` table
@@ -46,11 +46,11 @@ Votes
 | ColumnName | DataType | Details | 
 |------------|----------|---------| 
 | id | integer | not null, primary key | 
-| ownerId | integer | notNull, foreign key | 
-| questionId | integer | notNull, foreign key | 
-| value | boolean | notNull|
-| createdAt | timestamp | notNull |
-| updatedAt | timestamp | notNull |
+| ownerId | integer | not null, foreign key | 
+| questionId | integer | not null, foreign key | 
+| value | boolean | not null|
+| createdAt | timestamp | not null |
+| updatedAt | timestamp | not null |
 
 * `ownerId` references `Users` table
 * `questionId` references `Questions` table 
