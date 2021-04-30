@@ -22,7 +22,7 @@ Questions
 | createdAt | timestamp | notNull |
 | updatedAt | timestamp | notNull |
 
-* ownerId references Users table
+* `ownerId` references `Users` table
 
 Answers 
 
