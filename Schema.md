@@ -18,9 +18,11 @@ Questions
 | id | integer | pk, auto-incr |
 | Title | string | notNull | 
 | Query | text | notNull | 
-| ownerId | integer | fk, notNull, ref: Users.id | 
+| ownerId | integer | unique, notNull | 
 | createdAt | timestamp | notNull |
 | updatedAt | timestamp | notNull |
+
+* ownerId references Users table
 
 Answers 
 
@@ -28,22 +30,28 @@ Answers
 |------------|----------|---------| 
 | id | integer | pk, auto-incr | 
 | answer | text | notNull | 
-| ownerId | integer | fk, notNull, ref: Users.id | 
-| questionId | integer | fk, notNull, ref: Questions.id | 
+| ownerId | integer | unique, notNull | 
+| questionId | integer | unique, notNull | 
 | content | text | |
 | createdAt | timestamp | notNull |
 | updatedAt | timestamp | notNull |
+
+* ownerId references Users table
+* questionId references Questions table
 
 Votes
 
 | ColumnName | DataType | Details | 
 |------------|----------|---------| 
 | id | integer | pk, auto-incr | 
-| ownerId | integer | fk, notNull, ref: Users.id | 
-| questionId | integer | fk, notNull, ref: Questions.id | 
+| ownerId | integer | unique, notNull | 
+| questionId | integer | unique, notNull  | 
 | value | boolean | notNull|
 | createdAt | timestamp | notNull |
 | updatedAt | timestamp | notNull |
+
+* ownerId references Users table
+* questionId references Questions table 
 
 Visual Associations 
 
