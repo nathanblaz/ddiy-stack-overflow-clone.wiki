@@ -1,5 +1,5 @@
 # Splash
-* `GET /` (Display Questions in an order)
+* `GET /` (Display ALL Questions in an order)
 # Log-in
 * `GET /log-in` (render the form)
 * `POST /log-in` (Sign in with appropriate fields/Authenticate)
@@ -11,7 +11,6 @@
 * `PUT /users/:id` (Update user properties)
 * `DELETE /users/:id` (Delete user row)
 # Questions
-* `GET /questions` (Get ALL questions)
 * `POST /questions` (Posts new question)
 * `GET /questions/:id` (Get individual question by id)
 * `DELETE /questions/:id` (Delete specific question by id)
