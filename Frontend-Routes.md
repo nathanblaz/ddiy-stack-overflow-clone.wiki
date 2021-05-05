@@ -12,7 +12,7 @@
 # Users (Profile)
 * `GET /users/:id` (Show the user)
 * `PUT /users/edit/:id` (Update user properties)
-* `DELETE /users/edit/:id` (Delete user row)
+* `POST /users/edit/:id` (Delete user row)
 
 # Questions
 * `POST /questions` (Posts new question)
