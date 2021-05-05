@@ -11,8 +11,8 @@
 
 # Users (Profile)
 * `GET /users/:id` (Show the user)
-* `PUT /users/:id` (Update user properties)
-* `DELETE /users/:id` (Delete user row)
+* `PUT /users/edit/:id` (Update user properties)
+* `DELETE /users/edit/:id` (Delete user row)
 
 # Questions
 * `POST /questions` (Posts new question)
